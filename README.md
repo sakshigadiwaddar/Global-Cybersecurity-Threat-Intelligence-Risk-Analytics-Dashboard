@@ -1,4 +1,4 @@
-Intelligence-Risk-Analytics-Dashboard
+### Global Cybersecurity Threat Intelligence & Risk Analytics Dashboard
 
 ## Project Overview
 
@@ -276,21 +276,21 @@ Power BI | Power Query | DAX | Data Cleaning | Data Transformation | Data Modeli
 
 ## Executive Cybersecurity Overview
 
-<img width="1370" height="731" alt="Screenshot 2026-07-29 160854" src="https://github.com/user-attachments/assets/8fd8f0dc-9cb4-41a5-aca6-2397a5628163" />
+<img width="1366" height="727" alt="Screenshot 2026-07-29 200500" src="https://github.com/user-attachments/assets/598f7613-db40-441e-b426-114dc8dd7163" />
 
 ---
 
 ## Threat Intelligence Analysis
 
-<img width="1360" height="726" alt="Screenshot 2026-07-29 161955" src="https://github.com/user-attachments/assets/bc79d0d2-aa10-4deb-8bf3-96a967395ff1" />
+<img width="1372" height="727" alt="Screenshot 2026-07-29 200554" src="https://github.com/user-attachments/assets/cf1c805d-433e-4ce3-8643-c689099d5901" />
 
 ---
 ### Risk & Financial Impact
 
-<img width="1358" height="731" alt="Screenshot 2026-07-29 164438" src="https://github.com/user-attachments/assets/9c7f8441-6f79-440b-ae62-b483a5384731" />
+<img width="1366" height="735" alt="Screenshot 2026-07-29 200631" src="https://github.com/user-attachments/assets/923573a1-c903-4f90-8cc8-e05e6e7de583" />
 
 ---
 
 ### Defense & Incident Response
 
-<img width="1312" height="728" alt="Screenshot 2026-07-29 164631" src="https://github.com/user-attachments/assets/2a6f1ff3-b843-4cbb-a447-888cc2da1924" />
+<img width="1370" height="732" alt="Screenshot 2026-07-29 200716" src="https://github.com/user-attachments/assets/027d814d-aed7-4b0c-bd37-3a616e3f13b0" />
